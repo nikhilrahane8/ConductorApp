@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "525991371205",
+    "firebase_url": "https://plugmobility-1bcbd-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "plugmobility-1bcbd",
+    "storage_bucket": "plugmobility-1bcbd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525991371205:android:717b480415503287fe2bac",
+        "android_client_info": {
+          "package_name": "com.smartbus.conductorapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0gpOsW_nlheIeLZAO0gyKeHXQRrmwjbc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
